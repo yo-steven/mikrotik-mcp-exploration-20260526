@@ -1,0 +1,21 @@
+# API Reference
+
+Complete reference documentation for all MikroTik MCP tools.
+
+## Available Tool Categories
+
+- **[Interfaces](interfaces/README.md)** - All Interface Management (ethernet, bridge, PPPoE, SFP, LTE …)
+- **[VLAN](vlan/README.md)** - VLAN Interface Management
+- **[IP Address](ip-address/README.md)** - IP Address Management
+- **[DHCP](dhcp/README.md)** - DHCP Server Management
+- **[NAT](nat/README.md)** - NAT Rules Management
+- **[IP Pool](ip-pool/README.md)** - IP Pool Management
+- **[Backup](backup/README.md)** - Backup and Export Management
+- **[Logs](logs/README.md)** - Log Management
+- **[Firewall](firewall/README.md)** - Firewall Filter Rules Management
+- **[Routes](routes/README.md)** - Route Management
+- **[DNS](dns/README.md)** - DNS Management
+- **[Users](users/README.md)** - User Management
+- **[WireGuard](wireguard/README.md)** - WireGuard VPN Management
+- **[Queue](queue/README.md)** - Queue Types, Trees, and Simple Queues
+- **[Safe Mode](safe-mode/README.md)** - Safe Mode Session Management
